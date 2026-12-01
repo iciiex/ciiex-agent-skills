@@ -1,7 +1,6 @@
 ---
 name: task-and-follow-up-management
 description: Convert emails, meetings, documents, and requests into clear tasks, priorities, owners, due dates, dependencies, and follow-up plans. Use for task tracking, delegation, deadline monitoring, commitments, and project coordination.
-license: MIT
 metadata:
   version: "1.0.0"
   audience: executive-assistant
