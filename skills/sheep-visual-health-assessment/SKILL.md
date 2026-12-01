@@ -37,3 +37,27 @@ A single photo cannot reliably assign a formal sheep body-condition score becaus
 - Whether a veterinarian or laboratory should examine the animal.
 
 Never state "the sheep has [disease]" based solely on a photograph. Never recommend medication solely from image interpretation.
+
+## Fecal consistency scoring (1–5)
+When an image clearly shows sheep feces, optionally assign a descriptive consistency score using a recognized sheep-industry scale, while stating that the score is visual and provisional:
+- **1 — hard pellets:** distinct, firm, individual pellets.
+- **2 — thick:** thicker/clumped feces, retaining a formed shape.
+- **3 — soft / porridge-like:** soft pile with some shape.
+- **4 — runny:** loose, runny pile with little shape.
+- **5 — watery:** very liquid feces spreading as a wet patch; consistent with diarrhea if confirmed to be feces.
+
+Do not treat scores 2–3 as proof of disease. Feed composition, forage type, production stage and normal between-animal variation can affect consistency. Interpret the score alongside the animal's age, diet, clinical signs, recent changes and whether other sheep are affected. Record the exact panel/sample and avoid merging multiple images into one result.
+
+## Color and image-context cautions
+- Do not call dark or black feces healthy solely because they are formed. Distinguish ordinary dark-brown pellets from truly tarry, sticky, jet-black material where possible; suspected melena, weakness, pale mucous membranes or other illness requires prompt veterinary assessment.
+- Ground, bedding, mud, feed, shadow, moisture and image processing can alter apparent color and texture. State when the photo may be contaminated or the feces may not be fresh.
+- If several images or panels are supplied, label each sample separately (Panel 1, Panel 2, etc.), state whether it is one animal or multiple/unknown, and ask whether they are from the same time or different dates.
+
+## Test selection — do not use a generic test bundle
+Do not automatically recommend "fecal egg count / culture" as one combined test. Explain that a veterinarian selects tests based on age, history, outbreak pattern and clinical signs. Examples may include:
+- fecal flotation or quantitative worm egg count for selected gastrointestinal parasites;
+- coccidial oocyst count, with species interpretation where available, when age and signs support this differential;
+- targeted bacterial culture or PCR (for example Salmonella or Clostridium perfringens toxin/genotyping) when clinically indicated;
+- Cryptosporidium testing or other pathogen-specific testing where age and case pattern support it.
+
+A fecal egg count can be diluted by watery diarrhea, and parasite counts alone may not prove the cause of illness. Fresh samples should be collected and stored according to the receiving laboratory's instructions; a rectal sample may be preferable for an individual animal to reduce ground contamination. Do not instruct the owner to choose a broad laboratory panel without veterinary input.
