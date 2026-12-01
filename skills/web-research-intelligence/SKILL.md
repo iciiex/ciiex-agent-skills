@@ -1,7 +1,6 @@
 ---
 name: web-research-intelligence
 description: Conduct current web research, due diligence, market and competitor research, vendor comparisons, fact checking, and evidence-based executive briefs. Use when a question requires current, niche, or externally verifiable information.
-license: MIT
 metadata:
   version: "1.0.0"
   audience: executive-assistant
