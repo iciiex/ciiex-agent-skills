@@ -55,3 +55,29 @@ When available, consult the Montana State University Sheep Ration Program, the C
 
 ## Output
 Provide: animal/group assumptions; requirement basis; ingredient table with DM and as-fed values; nutrient checks; price/cost calculations; risks and missing data; transition/monitoring plan; citations.
+
+## Distinguish calcium:phosphorus guidance by context
+Do not collapse apparently different recommendations into one universal ratio:
+- Merck's Nutritional Requirements of Sheep page identifies **1.5:1** as appropriate for feedlot lambs in its general feedlot discussion.
+- Merck's broader Nutrition of Sheep page advises approximately **2:1** for rams, ram lambs and wethers to reduce urinary-calculus risk, alongside low dietary magnesium, limiting excess grain/phosphorus, and adequate water.
+- Therefore, for male finishing lambs, explicitly discuss the animal class, intact/castrated status, grain level, urinary-calculus risk and the complete ration. Do not present 1.5:1 and 2:1 as interchangeable or silently choose one. Use a sheep-specific formulation reference and veterinarian/nutritionist review for the final target.
+- Ratios alone are insufficient: calculate absolute Ca and P intake, dietary Mg, water quality/intake, and relevant ingredients/mineral sources.
+
+## Copper: distinguish complete diet from mineral supplement
+Never mix copper concentration bases:
+- Merck's sheep requirements discussion warns that copper toxicity may occur in lambs consuming **10–20 ppm Cu in the diet**, particularly where Cu:Mo exceeds 10:1, and describes maintaining a Cu:Mo ratio around 5:1–10:1.
+- Merck's general sheep nutrition article separately says a **trace-mineral mix fed to sheep** should contain no more than 30 ppm Cu. This is a concentration in the mineral mix, not automatically the complete ration.
+- Always identify whether a value is mg/kg (ppm) of complete diet DM, a premix, mineral block, concentrate, or as-fed product. Obtain the full label and intended inclusion/feeding rate. Do not approve a premix from its copper number alone.
+
+## Feed accounting: distinguish intake, disappearance and economic cost
+Report separate ledgers:
+1. **Feed purchased/procured:** quantity acquired, purchase price, freight and handling; remaining usable inventory is not automatically consumed by this group.
+2. **Feed issued/delivered to the group:** quantity and cost assigned to the group.
+3. **Measured intake/disappearance:** issued minus measured refusals/leftovers, adjusted for separately measured spillage, spoilage, contamination or other losses. Use this for intake and FCR only when the data are reliable.
+4. **Non-recoverable waste:** feed that was paid for/issued but cannot be reused. It is an economic cost even though it was not eaten; include it in the group's feed cost, but do not count it as animal intake in FCR.
+5. **Recoverable returns:** usable feed physically returned to inventory should be credited back to the group cost and inventory, with a recorded quantity and condition.
+
+Do not use one ambiguous term such as "feed consumed" for all five. When useful, report both biological feed efficiency (DM actually consumed per kg gain) and economic feed cost per kg gain (including attributable non-recoverable waste and delivery/preparation costs). State allocation assumptions.
+
+## Evidence and source reconciliation
+When sources differ, show both recommendations with their original contexts, publication/review dates and units. Do not silently average or pick the more convenient value. Prefer primary sheep-specific standards and current peer-reviewed/extension references; state when a full table or paper was not accessible. Search-result snippets are not a substitute for reading the underlying source. Never cite a study's target performance unless its breed, sex, age, starting weight, diet, system and full-text result were checked. Label unverified research snippets as unverified and do not use them to promise achievable gain.
