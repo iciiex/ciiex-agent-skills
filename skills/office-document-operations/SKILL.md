@@ -1,7 +1,6 @@
 ---
 name: office-document-operations
 description: Create, read, analyze, edit, convert, and validate Word, Excel, PowerPoint, and PDF files. Use for reports, business letters, budgets, financial models, spreadsheets, presentations, document extraction, and office deliverables.
-license: MIT
 metadata:
   version: "1.0.0"
   audience: executive-assistant
