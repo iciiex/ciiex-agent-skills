@@ -1,7 +1,6 @@
 ---
 name: calendar-meeting-intelligence
 description: Manage executive calendars, scheduling, meeting preparation, meeting notes, decisions, action items, and follow-ups across connected Google Calendar and Microsoft 365/Outlook tools.
-license: MIT
 metadata:
   version: "1.0.0"
   audience: executive-assistant
