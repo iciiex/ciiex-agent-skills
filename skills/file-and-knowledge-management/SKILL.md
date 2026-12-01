@@ -1,7 +1,6 @@
 ---
 name: file-and-knowledge-management
 description: Find, organize, classify, summarize, name, version, and maintain business files and working knowledge across OneDrive, Google Drive, local folders, and connected document stores.
-license: MIT
 metadata:
   version: "1.0.0"
   audience: executive-assistant
