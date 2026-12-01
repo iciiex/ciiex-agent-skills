@@ -96,3 +96,13 @@ When entering a custom feed, use the user's laboratory analysis. The program's h
 - Only claim that a least-cost/linear-programming optimum was calculated if an actual solver was run with documented objective, decision variables, constraints, feed bounds, and validated inputs.
 - If no solver is accessible, describe the result as a manually balanced candidate ration or scenario comparison, not an optimized least-cost ration.
 - The CGIAR/ICARDA workbook may require Excel Solver and should not be assumed executable in MausBot unless the required spreadsheet application, Solver add-in, macros and workbook have been safely verified.
+
+## Alternative reference tool: University of Maryland UME Sheep Ration Evaluator
+The Maryland Small Ruminant Page currently lists **"UME Sheep Ration Evaluator — uses 2007 NRC requirements"** among its nutrition spreadsheets:
+- Index: https://www.sheepandgoat.com/spreadsheets
+- Spreadsheet link target shown on the index: https://www.sheepandgoat.com/_files/ugd/aded98_31bc952b9ce240df90b4887171815e14.xlsx?dn=2013UMESheepRation.xlsx
+- The index page stated it was last updated 12.09.25 when checked on 1 December 2026.
+- The surrounding page says the spreadsheet tools are Excel workbooks; some protect formulas/structure but may be downloaded and used. This is not a live web API.
+- A Maryland Small Ruminant software overview describes the 2013 Sheep Ration Evaluator as using 2007 Nutrient Requirements of Small Ruminants and evaluating energy (TDN), CP, Ca, P and cost per day. Do not assume every listed capability is present in the current linked revision until the workbook itself is inspected.
+- The workbook binary has not yet been inspected or run in the current project. Treat it as a **candidate reference tool, not an approved calculator** until its formulas, units, animal classes, weight range, assumptions, protected formulas, Excel compatibility, and input/output behavior have been checked with test cases.
+- For a 30–65 kg Afshari finishing ram-lamb group, verify male class, weight range, expected gain capability, DM basis, minerals/copper constraints, feed analysis fields, and batch totals before use. A 2007 NRC label alone does not prove validation for Afshari sheep in Iran.
