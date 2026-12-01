@@ -28,6 +28,23 @@ A curated library of portable Agent Skills for the user's MausBot agents. The re
 | [stakeholder-relationship-management](skills/stakeholder-relationship-management/) | Contact context, relationship history, meeting briefs, and stakeholder follow-up. |
 | [travel-and-logistics-coordination](skills/travel-and-logistics-coordination/) | Travel research, route/hotel comparisons, itineraries, and trip changes. |
 
+## Sheep Farm Specialist skill suite
+
+For the independent **Damish Sheep Farm Specialist** bot, the repository also includes these eight sheep-specific skills:
+
+| Skill | Responsibility |
+|---|---|
+| [sheep-clinical-triage](skills/sheep-clinical-triage/) | Sheep clinical reasoning, urgency, differentials, diagnostics and veterinary escalation. |
+| [sheep-nutrition-and-ration](skills/sheep-nutrition-and-ration/) | Nutrient requirements, ration balancing, dry matter, feed cost and feed safety. |
+| [sheep-reproduction-and-lambing](skills/sheep-reproduction-and-lambing/) | Breeding, pregnancy, lambing, colostrum and neonatal monitoring. |
+| [sheep-parasite-biosecurity](skills/sheep-parasite-biosecurity/) | Fecal testing, parasite control, resistance, prevention and biosecurity. |
+| [sheep-husbandry-and-welfare](skills/sheep-husbandry-and-welfare/) | Housing, ventilation, bedding, handling, water, facilities and welfare. |
+| [sheep-visual-health-assessment](skills/sheep-visual-health-assessment/) | Cautious observation of sheep images; no definitive diagnosis from photos. |
+| [sheep-video-observation](skills/sheep-video-observation/) | Sequential-frame observation for gait, posture and behavior; video support must be verified. |
+| [sheep-performance-and-farm-analytics](skills/sheep-performance-and-farm-analytics/) | Weight gain, DM-based FCR, mortality, reproductive metrics and farm economics. |
+
+Enable only these eight skills for the Sheep Farm Specialist bot. The other skills in this repository are intended for different bots. Skills do not grant image, video, file, computer, or connected-app permissions.
+
 ## Install in MausBot
 1. Open the target bot's **Details → Skills**.
 2. In **Paste a skill link or owner/repo**, enter `iciiex/ciiex-agent-skills` or the repository URL.
