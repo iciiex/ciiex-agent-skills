@@ -30,3 +30,21 @@ This repository contains original, workspace-specific workflow instructions. The
 - Connected Apps, Computer mode, signed-in site sessions, and bot approval settings remain separate controls.
 - Repository skills are trusted instructions. Review changes before enabling them in production bots.
 - No license has been selected for this repository. The repository owner should choose a license before redistribution.
+
+## Sheep Farm Specialist references
+
+The sheep-specific skills were written as original workflow instructions and informed by the following authoritative and specialist resources. These links are starting points; regional veterinary and legal requirements must be checked before applying protocols.
+
+- MSD Veterinary Manual — Intestinal Diseases in Sheep and Goats: https://www.msdvetmanual.com/digestive-system/intestinal-diseases-in-ruminants/intestinal-diseases-in-sheep-and-goats
+- MSD Veterinary Manual — Coccidiosis of Sheep: https://www.merckvetmanual.com/digestive-system/coccidiosis/coccidiosis-of-sheep
+- MSD Veterinary Manual — Overview of Gastrointestinal Parasites of Ruminants: https://www.merckvetmanual.com/digestive-system/gastrointestinal-parasites-of-ruminants/overview-of-gastrointestinal-parasites-of-ruminants
+- Iowa State University Veterinary Diagnostic Laboratory — Parasitology results in sheep and goats: https://vetmed.iastate.edu/vdl/laboratories/parasitology/ruminants/
+- MSD Veterinary Manual — Nutrition of Sheep: https://www.merckvetmanual.com/management-and-nutrition/preventative-health-care-and-husbandry-of-sheep/nutrition-of-sheep
+- Montana State University — Sheep Ration Program: https://msusheepration.montana.edu/
+- CGIAR / ICARDA — Least Cost Ration Formulation Tool for Sheep: https://repo.mel.cgiar.org/items/586e06c1-2b8a-485c-b377-3c37ded92918
+- Utah State University Extension — Body Condition Scoring for Sheep: https://extension.usu.edu/animalhealth/research/body-condition-scoring-for-sheep
+- FAO — Improving Small Ruminant Health and Productivity (2026): https://doi.org/10.4060/ce0453en
+- Anthropic — Claude Models Overview: https://platform.claude.com/docs/en/models/overview
+- Anthropic — Vision Guide: https://platform.claude.com/docs/en/build-with-claude/vision
+
+Image/video handling is environment-dependent: vendor-level image support does not prove that a particular MausBot attachment flow passes images to a bot. Test in the actual bot. If raw video is not accepted, use ordered timestamped frames and verify that those frames are visible to the model.
