@@ -1,7 +1,6 @@
 ---
 name: browser-and-website-operations
 description: Operate websites and browser-based business systems using MausBot's built-in browser or authorized This PC computer control. Use for website navigation, authenticated portals, reading dashboards, data entry, downloads, web forms, and browser-based administrative workflows.
-license: MIT
 metadata:
   version: "1.0.0"
   audience: executive-assistant
