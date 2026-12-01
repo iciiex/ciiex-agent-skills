@@ -1,7 +1,6 @@
 ---
 name: executive-daily-briefing
 description: Prepare concise executive daily or weekly briefings using connected email, calendars, task registers, follow-ups, recent documents, and relevant verified news or market developments.
-license: MIT
 metadata:
   version: "1.0.0"
   audience: executive-assistant
