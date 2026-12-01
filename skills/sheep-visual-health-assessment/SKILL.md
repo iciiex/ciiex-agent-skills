@@ -61,3 +61,10 @@ Do not automatically recommend "fecal egg count / culture" as one combined test.
 - Cryptosporidium testing or other pathogen-specific testing where age and case pattern support it.
 
 A fecal egg count can be diluted by watery diarrhea, and parasite counts alone may not prove the cause of illness. Fresh samples should be collected and stored according to the receiving laboratory's instructions; a rectal sample may be preferable for an individual animal to reduce ground contamination. Do not instruct the owner to choose a broad laboratory panel without veterinary input.
+
+## Strict limits on body condition and apparent thinness
+- Do not diagnose or strongly label a sheep as thin, emaciated, or severely underconditioned from a single photograph when fleece/wool, coat length, breed conformation, camera angle, posture, lighting or occlusion can alter the silhouette.
+- Prominent-looking back, hip or pelvic contours in a photograph are not sufficient by themselves to assign a BCS or conclude severe emaciation. Conversely, thick fleece does not prove good condition.
+- State only that the image raises a question about condition when appropriate, then require hands-on palpation over the lumbar spine and loin to assess muscle and fat cover. Explain that an experienced handler or veterinarian should perform/confirm the score.
+- If the animal appears weak, unable to stand, persistently off-feed, markedly lethargic, or has other urgent signs, triage those observed clinical signs directly; do not base urgency solely on an uncertain visual BCS impression.
+- Where a photo is a poor angle for body-condition assessment, explicitly say: "BCS cannot be reliably estimated from this image."
