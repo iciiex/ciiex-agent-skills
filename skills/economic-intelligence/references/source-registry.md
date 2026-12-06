@@ -49,3 +49,18 @@ Prefer audited annual reports and regulatory filings, official company disclosur
 8. Primary data, estimate, forecast or commentary.
 
 Do not scrape, reproduce or redistribute restricted data contrary to source terms. Link to original material rather than copying large sections.
+
+## Iran: exchange-rate and indicator verification checklist (v1.0.1)
+Rate categories (record which one applies; never merge categories into one series without explaining why): official or administratively set; commercial or regulated market; exchange-center (including any official exchange platform); open (free) market; other transaction-specific rates (for example import, remittance or contract-specific).
+
+For each quoted rate record: category; pair and unit (rial or toman per USD/EUR/etc.; 1 toman = 10 rials); date or observation period; source and its type; the transactions or context the rate represents, if known.
+
+Primary-source starting points (verify current URLs; a site may be unreachable): Central Bank of Iran (cbi.ir) for official rates, policy rates and monetary statistics; Statistical Center of Iran (amar.org.ir) for CPI and inflation releases; any official exchange-center platform for exchange-center quotations. Market aggregators, news sites and crypto or price-tracker sites are secondary or market-quotation evidence.
+
+Corroboration rule: a material official or regulated rate needs at least two independent credible sources. Independence means different underlying sources. Do not treat two websites reproducing the same underlying source as independent. If only one secondary source is found, label it "secondary-source reported", say independent confirmation was unavailable, and lower confidence.
+
+Inflation figures: say whether the figure is point-to-point, annual-average or monthly, which Solar Hijri (and Gregorian) month it measures, and the release date; label forecasts (for example, IMF WEO) separately from official observations.
+
+## Source verification record (template)
+| Claim | Value and unit | Institution | Document / page title | Publication date | Observation period | Original opened? (yes/no) | Class (primary / corroborated / secondary / ...) | Limitation |
+|---|---|---|---|---|---|---|---|---|

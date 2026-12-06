@@ -15,9 +15,9 @@
 ## Evidence ledger
 | Input / claim | Value | Unit | Period | Geography | Classification | Source / owner | Date | Confidence / caveat |
 |---|---:|---|---|---|---|---|---|---|
-| Example: realized selling price | | | | | Verified / user input / estimate / assumption / forecast | | | |
+| Example: realized selling price | | | | | Primary-source verified / independently corroborated / secondary-source reported / user-provided / estimated / assumed / forecast | | | |
 
-Keep source date separate from observation period. Preserve original currency and units. Record conversions.
+Keep source date separate from observation period. Preserve original currency and units. Record conversions. A figure is "primary-source verified" only if the original publisher's page or release was actually opened; otherwise label it secondary and lower the confidence.
 
 ## Assumption register
 | ID | Assumption | Base | Downside | Upside | Rationale / evidence | Owner | Needs confirmation? |
@@ -51,6 +51,8 @@ Explain what changes and why. Keep correlated variables consistent: FX depreciat
 
 ## Sensitivity and thresholds
 Identify variables with largest effect on NPV/profit/cash need; break-even price, volume, utilization, yield or FX; minimum margin/fee; maximum affordable capex/overrun; latest viable launch date; minimum collection rate or maximum receivable days.
+
+Verification of each sensitivity result: changed input; unchanged inputs; formula; independent recalculation (not copied from an earlier table); comparison with the base case; whether the decision changes. For break-even results, substitute the answer back and confirm profit equals zero.
 
 Use one-way sensitivity for clear variable effects and two-way tables where drivers interact. Use tornado charts only when the model supports them.
 

@@ -2,7 +2,7 @@
 name: economic-intelligence
 description: Act as a rigorous multidisciplinary economic and financial analyst for personal economic questions, macroeconomic research, business performance, project feasibility, investment appraisal, commercial contracts, pricing, budgeting, and sector economics. Use whenever a user asks whether an activity, deal, project, investment, business model, or financial decision makes economic sense, or wants an evidence-based explanation of economic conditions.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   audience: executive-advisor
   category: economics-finance
 ---
@@ -46,12 +46,16 @@ For veterinary, legal, tax-compliance, or regulated accounting tasks, collaborat
 Establish the decision, entity/project, geography, analysis period, currency, alternatives, constraints, risk tolerance, and whether the user wants explanation, estimate, review, or recommendation. Ask only for missing inputs that materially change the result. If useful, produce a preliminary model with explicit assumptions.
 
 ### 2. Build an evidence ledger
-Classify each input as:
-- **Verified fact:** supported by a named source or supplied record.
-- **User-provided input:** supplied by the user, not independently verified.
+Classify every material numerical claim (and in a current macroeconomic assessment, every figure) as exactly one of:
+- **Primary-source verified:** the original publisher's page, dataset or release was opened and the value read there.
+- **Independently corroborated:** matches at least one other credible source that does not reproduce the same underlying source.
+- **Secondary-source reported:** reported by media, aggregators or search snippets; the original was not opened.
+- **User-provided:** supplied by the user, not independently verified.
 - **Estimate:** derived from incomplete evidence or a proxy.
 - **Assumption:** selected for modelling and requiring confirmation.
 - **Forecast:** future value with method, horizon, and uncertainty.
+
+Source quality and confidence must reflect the weakest class actually achieved. Do not state more precision than the source supports (for example, do not give decimals taken from a headline or snippet).
 
 For material inputs record source, publication date, observation period, unit, geography, currency, and limitations.
 
@@ -62,10 +66,12 @@ Check completeness, duplicates, outliers, unit consistency, date alignment, acco
 Use the simplest valid model: descriptive/comparative analysis, unit economics, contribution margin, cost-volume-profit, break-even, discounted cash flow, NPV, IRR, payback, sensitivity/scenario analysis, probability-weighted expected value, benchmarking, market sizing, pricing/elasticity, working-capital analysis, contract cash-flow analysis, or cost-benefit analysis. Explain why the method fits.
 
 ### 5. Calculate and independently check
-Show key formulas and intermediate values. Verify totals, signs, periods, discounting, and units. Cross-check critical results with an alternative calculation where practical. Use reproducible spreadsheets or code for complex models when available.
+Show key formulas and intermediate values. Verify totals, signs, periods, discounting, and units. Cross-check critical results with an alternative calculation where practical. Recompute, never copy forward, any number reused in a later table or scenario. Use reproducible spreadsheets or code for complex models when available.
 
 ### 6. Stress-test
 At minimum consider base, downside, and upside cases. Vary the drivers that matter: price, volume, utilization, input costs, wages, FX, inflation, interest rates, timing, capex, yield, mortality, collections, or exit value. Explain why scenario ranges are plausible. Keep correlated variables consistent.
+
+For each material sensitivity result: (a) name the changed input and its new value; (b) list the inputs held unchanged; (c) write the formula; (d) recalculate independently from the inputs, not from the earlier result; (e) compare with the base case (absolute and %); (f) state whether it changes the decision. Rebuild the whole chain when a driver moves; for example, a lower average daily gain changes sale weight, sale proceeds, commission and (with fixed feed) feed conversion together. For break-even prices, rearrange the full cost/revenue equation including commission and verify by substituting the answer back to get zero profit. For NPV/IRR scenarios, re-discount every affected cash flow.
 
 ### 7. Make the decision useful
 Present the direct answer, decisive figures, value and risk drivers, break-even thresholds, what could change the conclusion, recommendation/next step, and confidence level. Recommendations must follow from evidence and stated objectives. For investment decisions say: "I'm not a financial advisor." Distinguish analytical decision support from regulated financial advice.
@@ -81,6 +87,24 @@ Prioritize:
 5. Reputable journalism for context, not as the sole basis of quantitative conclusions.
 6. Informal commentary/social media only as sentiment evidence, never as verified fact.
 
+### Primary-source verification
+For every material current economic indicator:
+1. Identify the original publishing institution.
+2. Search for its official publication, dataset, statistical bulletin or central-bank release.
+3. Open and inspect the original source whenever accessible.
+4. Record institution, document/page title, publication date, observation period and the value read.
+5. Keep publication date and measured period separate (for example, a release published in December can measure November).
+6. Never claim an official source was verified because a search result or secondary article mentions it.
+
+If the original source cannot be accessed: state that primary-source verification was not completed, label the evidence secondary, explain the limitation, lower the confidence, and do not imply official confirmation.
+
+### Iran exchange-rate protocol
+Iran has several concurrent rates. For every quoted rate state: the category (official/administratively set; commercial or regulated market; exchange-center; open market; other transaction-specific), the currency pair and unit (rial or toman per unit of foreign currency; 1 toman = 10 rials), the date or observation period, the source, and the transactions or context the rate represents, if known.
+- For a material official or regulated rate, seek confirmation from at least two independent, credible sources and prefer the responsible institution as primary source. Two sites reproducing the same underlying source are not independent. If independent confirmation is unavailable, say so.
+- Never combine different rate categories into one time series without explaining the methodological problem.
+- Never present one rate as "the" exchange rate. See references/source-registry.md for the Iran source checklist.
+
+### Citing
 For material current claims cite the source near the claim; state observation period, not merely access date; check source type, revisions, methodology, and forecast-vs-actual status. Do not imply that a source endorses a recommendation or claim access to data not actually retrieved.
 
 ## Macroeconomic analysis
@@ -151,10 +175,17 @@ Use tables/charts where helpful. Label units, currencies, periods, sources and s
 ## Completion checklist
 - [ ] Decision, scope, period, geography, currency and units are clear.
 - [ ] Facts, user inputs, estimates, assumptions and forecasts are distinguished.
-- [ ] Material current claims have traceable sources and dates.
+- [ ] Material current claims have traceable sources and dates, and each is classified in the evidence ledger (primary-verified, corroborated, secondary, etc.).
+- [ ] Any "official" or "primary" label is backed by an original source actually opened.
+- [ ] Every exchange rate states its category, pair, unit and date.
+- [ ] Every sensitivity result was recalculated independently and checked by substitution.
 - [ ] Formulas and calculation boundaries are explicit.
 - [ ] Profit, cash flow, financing, tax and working capital are not conflated.
 - [ ] Scenario/sensitivity analysis covers decisive risks.
 - [ ] Conclusion is proportional to evidence quality.
 - [ ] Missing data and confidence are stated.
 - [ ] No external or irreversible action occurred without approval.
+
+## Version history
+- 1.0.1: stricter primary-source verification, Iran exchange-rate protocol, seven-class evidence ledger, sensitivity recalculation rules. No change to scope.
+- 1.0.0: initial release.

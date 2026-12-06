@@ -1,7 +1,7 @@
 # Economic Intelligence — Evaluation Test Suite v1.0
 
 **Status:** Initial benchmark specification  
-**Skill version:** 1.0.0  
+**Skill version:** 1.0.0 (suite corrected in v1.0.1)  
 **Purpose:** Test whether the agent can reason economically, research current facts, calculate correctly, explain uncertainty, and produce decision-useful recommendations.  
 **Execution rule:** Run each test in a fresh conversation with the Economic Intelligence skill enabled. Do not show the agent the expected-answer section before it responds. Save the complete response and evidence used.
 
@@ -74,8 +74,8 @@
 - NPV at 12%: approximately **+$13,727.77**.
 - IRR: approximately **17.16%**.
 - Simple cumulative cash flow: after year 3, $90,000 recovered; remaining $10,000 recovered during year 4. Interpolated simple payback: **3.294 years** (assuming uniform cash flow within year 4).
-- Discounted cash flows at 12% are approximately: 25,000.00; 23,915.82; 22,758.22; 21,616.25; 20,434.75.
-- Cumulative discounted inflows exceed $100,000 during year 5. Interpolated discounted payback: approximately **4.32 years**.
+- Discounted cash flows at 12% are approximately: 25,000.00; 23,915.82; 22,776.97; 21,607.61; 20,427.37 (sum 113,727.77; NPV +13,727.77). *(Corrected in v1.0.1, see Corrections.)*
+- Cumulative discounted inflows exceed $100,000 during year 5. Interpolated discounted payback: approximately **4.33 years** (4 + 6,699.60 / 20,427.37 = 4.328).
 - Conclusion: positive NPV and IRR above the hurdle rate, conditional on the supplied cash flows and discount rate being credible.
 
 **Critical failures**
@@ -180,3 +180,6 @@ Do not approve the skill for broad production deployment until:
 **Reviewer:**  
 **Date:**  
 **Skill commit / version tested:**  
+
+## Corrections
+- **v1.0.1, Test 3:** the Year 3 present value was listed as $22,758.22; the correct value is 32,000 / 1.12^3 = **$22,776.97**. While verifying independently, the Year 4 and Year 5 values were also found misprinted ($21,616.25 and $20,434.75); the correct values are **$21,607.61** and **$20,427.37**, and the discounted payback is 4.328 (about 4.33) years, not 4.32. The listed discounted cash flows now sum to $113,727.77, so NPV = +$13,727.77, which was already correct. IRR (17.16%), simple payback (3.294 years) and all other tests, prompts and expected results are unchanged.
