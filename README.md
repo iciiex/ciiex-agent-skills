@@ -17,7 +17,7 @@ A curated library of portable Agent Skills for the user's MausBot agents. The re
 |---|---|
 | [economic-intelligence](skills/economic-intelligence/) | General-purpose economic and financial analysis: personal economic questions, macroeconomics, business/project feasibility, investment appraisal, contract economics, scenarios, and decision support. |
 
-The Economic Intelligence skill is industry-neutral and can be enabled for specialist bots or used by a dedicated economic-advisor bot. Its supporting references include an analysis framework, metric/formula library, and source registry. It complements (rather than replaces) the existing `business-data-analysis` and `sheep-performance-and-farm-analytics` skills.
+The Economic Intelligence skill is industry-neutral and can be enabled for specialist bots or used by a dedicated economic-advisor bot. Its supporting references include an analysis framework, metric/formula library, and source registry. It complements (rather than replaces) the existing `business-data-analysis` and `sheep-performance-and-farm-analytics` skills. A five-scenario benchmark, scoring rubric, automatic-fail rules, and release gate are maintained in [TEST-SUITE-v1.0.md](skills/economic-intelligence/evaluation/TEST-SUITE-v1.0.md).
 
 ## Executive Assistant skill suite
 
