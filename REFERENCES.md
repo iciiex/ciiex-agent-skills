@@ -48,3 +48,10 @@ The sheep-specific skills were written as original workflow instructions and inf
 - Anthropic — Vision Guide: https://platform.claude.com/docs/en/build-with-claude/vision
 
 Image/video handling is environment-dependent: vendor-level image support does not prove that a particular MausBot attachment flow passes images to a bot. Test in the actual bot. If raw video is not accepted, use ordered timestamped frames and verify that those frames are visible to the model.
+
+
+## Economic Intelligence references
+
+The Economic Intelligence skill contains an in-skill source registry at `skills/economic-intelligence/references/source-registry.md`. It prioritizes primary national data, central banks, and international institutions including the World Bank, IMF, OECD, UN, WTO, ILO, FAO, UNCTAD, and BIS. It also links to academic research discovery services such as NBER, CEPR, RePEc/IDEAS, and Google Scholar. These are starting points only: agents must verify current datasets, publication vintages, definitions, geography, and licensing before citing or using data.
+
+The skill's analytical templates and formula library are original repository materials. They are intended as decision-support guidance, not as a substitute for jurisdiction-specific legal, tax, accounting, veterinary, or regulated financial advice.
