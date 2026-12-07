@@ -45,6 +45,25 @@ For the independent **Damish Sheep Farm Specialist** bot, the repository also in
 
 Enable only these eight skills for the Sheep Farm Specialist bot. The other skills in this repository are intended for different bots. Skills do not grant image, video, file, computer, or connected-app permissions.
 
+## Product Management Specialist skill suite
+
+For the Senior / Principal Product Manager specialist bot in OpenMausBot, see [PRODUCT-MANAGEMENT-SUITE.md](PRODUCT-MANAGEMENT-SUITE.md). Import and enable these twelve skills only on the dedicated Product Manager bot; do not enable them globally or on unrelated agents.
+
+| Skill | Responsibility |
+|---|---|
+| [product-discovery](skills/product-discovery/) | Discover and validate user/business problems. |
+| [stakeholder-alignment](skills/stakeholder-alignment/) | Stakeholder mapping, alignment and decision rights. |
+| [business-to-technical-translation](skills/business-to-technical-translation/) | Translate business intent into engineering requirements. |
+| [product-requirements-prd](skills/product-requirements-prd/) | PRDs, user stories and acceptance criteria. |
+| [product-strategy-roadmap](skills/product-strategy-roadmap/) | Product strategy, outcomes and roadmap. |
+| [prioritization-backlog](skills/prioritization-backlog/) | Evidence-based prioritization and backlog. |
+| [technical-product-management](skills/technical-product-management/) | Feasibility, NFRs and engineering collaboration. |
+| [product-analytics-metrics](skills/product-analytics-metrics/) | KPI definitions, analytics and product learning. |
+| [product-delivery-release](skills/product-delivery-release/) | Delivery, acceptance and release readiness. |
+| [ai-agent-product-management](skills/ai-agent-product-management/) | AI-agent product lifecycle, permissions and evaluation. |
+| [product-governance-change-control](skills/product-governance-change-control/) | Decisions, traceability and change control. |
+| [executive-product-briefing](skills/executive-product-briefing/) | Executive updates and decision briefs. |
+
 ## Install in MausBot
 1. Open the target bot's **Details → Skills**.
 2. In **Paste a skill link or owner/repo**, enter `iciiex/ciiex-agent-skills` or the repository URL.
