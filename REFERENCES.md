@@ -48,3 +48,15 @@ The sheep-specific skills were written as original workflow instructions and inf
 - Anthropic — Vision Guide: https://platform.claude.com/docs/en/build-with-claude/vision
 
 Image/video handling is environment-dependent: vendor-level image support does not prove that a particular MausBot attachment flow passes images to a bot. Test in the actual bot. If raw video is not accepted, use ordered timestamped frames and verify that those frames are visible to the model.
+
+
+## QA and application security references
+
+- OWASP Top 10: https://owasp.org/www-project-top-ten/
+- OWASP Application Security Verification Standard (ASVS): https://owasp.org/www-project-application-security-verification-standard/
+- OWASP Web Security Testing Guide: https://owasp.org/www-project-web-security-testing-guide/
+- OWASP API Security Top 10: https://owasp.org/www-project-api-security/
+- Playwright documentation: https://playwright.dev/docs/intro
+- OWASP ZAP documentation: https://www.zaproxy.org/docs/
+
+These references inform test design and security coverage. They do not authorize testing any system; every target, environment and test method must be explicitly in scope.
