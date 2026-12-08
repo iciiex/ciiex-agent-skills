@@ -79,3 +79,17 @@ The skills use the open Agent Skills folder format: one directory per skill, wit
 These skills are original workflow instructions authored for this workspace. Their structure follows the public Agent Skills format and authoring guidance. External repositories and documentation are used as references, not copied wholesale. See [REFERENCES.md](REFERENCES.md).
 
 No license has been selected for the repository. Do not redistribute these workspace-specific skills until the repository owner chooses a license.
+
+
+## Independent Tester Specialist skill suite
+
+For the dedicated **Tester — Independent QA & Application Security** bot, see [TESTER-SUITE.md](TESTER-SUITE.md). Import and enable these six skills only on Tester; do not enable them globally or on unrelated agents.
+
+| Skill | Responsibility |
+|---|---|
+| [browser-automation-testing](skills/browser-automation-testing/) | Real browser workflows, UI behavior and diagnostics |
+| [functional-qa-testing](skills/functional-qa-testing/) | Acceptance criteria, forms, workflows and data integrity |
+| [application-security-testing](skills/application-security-testing/) | Authorized OWASP-aligned security assessment |
+| [api-integration-testing](skills/api-integration-testing/) | API contracts, authorization and integrations |
+| [regression-testing](skills/regression-testing/) | Fix verification and regression coverage |
+| [qa-reporting-and-evidence](skills/qa-reporting-and-evidence/) | Evidence-based QA reports and defect handoff |
